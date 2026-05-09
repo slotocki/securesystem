@@ -1,0 +1,22 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Logs
+*.log
+
+## Test results
+TestResults/
+[Cc]overage*/
+
+## Local secrets / keys (NEVER commit private keys)
+keys/private.pem
+keys/*.key
+*.pfx
+*.snk
+
+## Generated SARIF
+*.sarif

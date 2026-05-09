@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>UpdateClient</RootNamespace>
+    <AssemblyName>UpdateClient</AssemblyName>
+    <ApplicationIcon></ApplicationIcon>
+    <!-- WPF generates partial classes; suppress doc-warnings for code-behind. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SecureUpdate.Core\SecureUpdate.Core.csproj" />
+  </ItemGroup>
+</Project>
